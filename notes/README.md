@@ -1,0 +1,3 @@
+# notes
+
+Daily market observations.
