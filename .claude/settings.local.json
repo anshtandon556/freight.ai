@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(git init *)",
+      "Bash(cd /tmp/freightai-scaffold && cat package.json && echo \"---TS---\" && cat tsconfig.json)",
+      "Read(//private/tmp/freightai-scaffold/**)"
+    ]
+  }
+}
